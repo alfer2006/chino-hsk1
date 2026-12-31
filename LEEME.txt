@@ -1,0 +1,35 @@
+CHINO HSK 1 — ESTRUCTURA Y COPIAS DE SEGURIDAD
+
+Abrir la web
+1. Extrae todo el ZIP en una carpeta normal. No abras index.html desde dentro del ZIP.
+2. Abre chino-hsk1/index.html con Chrome, Edge o Firefox.
+3. La web funciona localmente; no necesita instalar dependencias.
+
+Archivos principales
+- index.html: estructura y navegación.
+- styles.css: estilos, diseño adaptable y accesibilidad visual.
+- data.js: contenido de las 15 lecciones.
+- frequency.js: datos de Frequency List.
+- app.js: navegación, reproductores, práctica, fonética y simulacro.
+- backup.js: exportación y restauración del progreso.
+- audio/ e img/: recursos locales.
+
+Copia de seguridad
+- Abre el menú «Datos» situado a la derecha de la navegación.
+- Usa «Exportar copia» para descargar un JSON con palabras conocidas, progreso SRS, estadísticas de fonética y ajustes de audio.
+- Usa «Restaurar copia» para importar un JSON generado por esta web. La restauración sustituye el progreso actual y pide confirmación.
+- Guarda el JSON en otro lugar (por ejemplo, OneDrive o una memoria USB).
+- El progreso local del navegador no se sincroniza automáticamente entre dispositivos ni perfiles.
+
+Notas técnicas
+- Los audios de los reproductores se cargan bajo demanda (preload=none).
+- Las imágenes del workbook y simulacro usan carga diferida.
+- El progreso se almacena localmente en el navegador.
+- Para cambios futuros, conserva siempre el ZIP anterior y una copia JSON del progreso.
+
+
+Actualización visual
+- Las tarjetas de teoría conservan navegación y revelado, pero ya no incluyen el botón «Me la sé».
+- El entrenamiento auditivo tiene modos separados de tono, vocal y mixto; las respuestas se activan tras reproducir el audio.
+- Las valoraciones SRS tienen el mismo estilo y muestran intervalos con singular/plural correctos.
+- Exportar y restaurar se encuentran en el menú «Datos», separado de las secciones de estudio.

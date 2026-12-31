@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#b83e35">
+<meta name="description" content="Curso de chino mandarín HSK 1 con lecciones, vocabulario, fonética y práctica espaciada.">
+<title>Chino HSK 1</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<h1>汉语 HSK 1</h1>
+<nav id="mainnav" aria-label="Navegación principal">
+<details id="topicMenu" class="navmenu"><summary>📚 Temas</summary><div id="topicItems"></div></details>
+<button id="navPh" type="button" onclick="ir('Fonética')">🎧 Fonética</button>
+<button id="navFreq" type="button" onclick="ir('Frecuencia')">📊 Frecuencia</button>
+<button id="navPractice" type="button" onclick="ir('Practicar')">🧠 Practicar</button>
+<button id="bsim" type="button" onclick="simulacro()">模拟 Simulacro</button>
+<details id="toolsMenu" class="navmenu utility-menu"><summary aria-label="Herramientas y datos">⚙ Datos</summary><div id="toolsItems"><button id="backupExport" type="button" onclick="exportarProgreso()">↓ Exportar copia</button><button id="backupImport" type="button" onclick="document.getElementById('backupFile').click()">↑ Restaurar copia</button><p>Guarda o recupera tu progreso de estudio.</p></div></details>
+<input id="backupFile" type="file" accept="application/json,.json" hidden aria-label="Seleccionar copia de seguridad">
+</nav><nav id="tabs" aria-label="Secciones del tema"></nav><main id="m" tabindex="-1"></main>
+<script src="data.js" defer></script>
+<script src="frequency.js" defer></script>
+<script src="app.js" defer></script>
+<script src="backup.js" defer></script>
+</body>
+</html>
